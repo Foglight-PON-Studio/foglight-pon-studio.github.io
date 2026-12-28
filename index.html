@@ -16,8 +16,9 @@
 @media(max-width:1080px){.wrap,.mast-inner{width:90%}.panorama{width:max(100%,910px);left:auto;right:min(0px,calc(25vw - 228px));bottom:-42px}.news{display:block}.caption{display:block}.jump{margin-top:10px}.titles{gap:20px}.mast-inner{gap:20px}nav{gap:19px}.sound-label{display:none}}
 @media(max-width:760px){.mast-inner{height:68px;gap:8px}.brand{font-size:clamp(15px,4.5vw,20px);gap:7px}.brand svg{width:29px}.mast-inner:has(#menu:not([hidden])) nav:not(.open){display:none}.mast-inner nav.open{display:grid;position:absolute;top:100%;left:0;width:100%;background:#091728;padding:18px 5%;gap:0}.mast-inner nav a{border-bottom:1px solid var(--line)}#menu{width:44px;height:44px;display:grid;align-content:center;justify-items:center;gap:6px}#menu span{width:23px;height:1px;background:currentColor}.hero{height:590px}.hero-inner{align-items:start;padding-top:123px}.panorama{width:835px;right:calc(25vw - 232px);bottom:-10px}.panorama img{max-width:none}.sky:after{background:linear-gradient(#04102055,transparent 65%,#07111d),linear-gradient(90deg,#05112166,transparent 80%)}h1{font-size:clamp(37px,10vw,52px);margin:18px 0 26px}.eyebrow{font-size:10px}.action{min-height:48px;padding:10px 17px;gap:15px;font-size:14px}.titles,.about-grid{display:block}.game+.game{margin-top:35px}.block{padding:46px 0}.games{padding-top:16px}.heading{gap:12px;margin-bottom:24px}.heading small{font-size:12px}.heading svg{width:20px}.posts a{grid-template-columns:auto 1fr auto;gap:8px 18px}.headline{grid-column:1/3}.posts svg{grid-column:3;grid-row:1/3}.topic{text-align:left}.emblem{width:190px;margin:20px auto 0}.statement{font-size:clamp(15px,4vw,23px)}.foot-row small,.to-top{font-size:12px}.game-title span{font-size:9px}.dialog-body{padding:18px}.dialog-bar{padding-left:18px}.chapters a{gap:9px}.chapters h3{font-size:17px}.chapters p{display:none}.chapters small{font-size:11px}.dialog-body h2{font-size:23px}.dialog-body h2 span{font-size:13px}.windows{flex-wrap:wrap;gap:6px}.orb-links{gap:0}.orb-links a{font-size:13px}.intro{font-size:13px}.mast-inner:not(:has(#menu:not([hidden]))) nav{position:absolute;top:60px;left:5%;font-size:12px}}
 
-#teaser{display:grid;grid-template-columns:1fr 1.9fr;align-items:center;gap:4%;border-block:1px solid var(--line);padding:44px 0;margin-bottom:42px;color:#c5d2de}#teaser video{width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:6px}#film-title{color:white;letter-spacing:.2em;font-size:34px;margin:8px 0}#watch{margin-top:22px;padding:10px 18px;font-size:14px}#teaser .text-link{font-size:13px}.trailer-link:hover{text-decoration:underline}
-@media(max-width:900px){#teaser{display:flex;flex-direction:column;gap:12px;align-items:start;padding:28px 0;margin-bottom:0}#teaser video{order:-1}#teaser .eyebrow{margin-top:12px}#teaser p{font-size:14px}#film-title{font-size:24px}#watch{margin-top:14px}}
+:is(#teaser,#amamiya-teaser){display:grid;grid-template-columns:1fr 1.9fr;align-items:center;gap:4%;border-block:1px solid var(--line);padding:44px 0;margin-bottom:42px;color:#c5d2de}:is(#teaser,#amamiya-teaser) video{width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:6px}:is(#film-title,#agency-title){color:white;letter-spacing:.2em;font-size:34px;margin:8px 0}:is(#watch,#watch-amamiya){margin-top:22px;padding:10px 18px;font-size:14px}:is(#teaser,#amamiya-teaser) .text-link{font-size:13px}.trailer-link:hover{text-decoration:underline}
+@media(max-width:900px){:is(#teaser,#amamiya-teaser){display:flex;flex-direction:column;gap:12px;align-items:start;padding:28px 0;margin-bottom:0}:is(#teaser,#amamiya-teaser) video{order:-1}:is(#teaser,#amamiya-teaser) .eyebrow{margin-top:12px}:is(#teaser,#amamiya-teaser) p{font-size:14px}:is(#film-title,#agency-title){font-size:24px}:is(#watch,#watch-amamiya){margin-top:14px}}
+#teaser{border-bottom:0;margin-bottom:0}#amamiya-teaser .eyebrow{letter-spacing:.15em;line-height:1.6}#agency-title{font-family:var(--serif);letter-spacing:.06em}
 @media(min-width:761px){#menu{display:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}</style>
 </head>
 <body id="top">
@@ -62,6 +63,7 @@
      </div>
      <div class="caption"><div><p class="genre">謎解き・推理アドベンチャー</p><p>助手の小春と現場を調べ、証言の矛盾を突き止めよう。</p></div><span class="jump">事件簿を選ぶ<svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></span></div>
     </a>
+    <a class="text-link trailer-link" href="#amamiya-teaser">▶　ティザー映像を見る（15秒）</a>
    </article>
    <article class="game orbit">
     <a class="game-link" href="https://github.com/Foglight-PON-Studio/orbit-break/releases/tag/v3.0" data-open="orbit" aria-label="星環突破 — ORBIT BREAK のゲーム画面とダウンロード" target="_blank" rel="noopener noreferrer">
@@ -83,6 +85,15 @@
    <a class="text-link" href="OrbitBreak-15s.mp4">MP4で開く（18.3 MB）</a>
   </div>
   <video id="movie" aria-label="星環突破 ティザー映像（15秒）" controls playsinline preload="none" poster="orbit-poster.webp" width="1920" height="1080" src="OrbitBreak-15s.mp4"></video>
+ </section>
+ <section id="amamiya-teaser" class="wrap" aria-labelledby="agency-title">
+  <div><p class="eyebrow" lang="en">AMAMIYA DETECTIVE AGENCY</p>
+   <h2 id="agency-title">雨宮探偵事務所</h2>
+   <p>雨の映画館、霧の岬、織物工場。<br>小春と一緒に、証言の矛盾を見抜こう。</p>
+   <button class="action" id="watch-amamiya" type="button" aria-controls="amamiya-movie" hidden>▶　ティザーを再生（15秒）</button>
+   <a class="text-link" href="Amamiya-15s.mp4">MP4で開く（7.4 MB）</a>
+  </div>
+  <video id="amamiya-movie" aria-label="雨宮探偵事務所 ティザー映像（15秒）" controls playsinline preload="none" poster="amamiya-poster.webp" width="1920" height="1080" src="Amamiya-15s.mp4"></video>
  </section>
  <section class="wrap block news" id="news" aria-labelledby="n-heading">
   <h2 id="n-heading" class="heading"><svg aria-hidden="true"><use href="#star"/></svg><span lang="en">News</span><small>お知らせ</small></h2>
@@ -145,14 +156,18 @@ audio.volume=.3;function sync(){sound.setAttribute('aria-pressed',!audio.paused)
 audio.onplay=audio.onpause=sync;sound.onclick=()=>{let status=$('.audio-status');status.textContent='';if(audio.paused)audio.play().catch(()=>{status.textContent='BGMを再生できませんでした。'});else audio.pause()};
 addEventListener('pagehide',()=>audio.pause());document.addEventListener('visibilitychange',()=>{if(document.hidden)audio.pause()});
 
-const movie=$('#movie'),watch=$('#watch');
-watch.hidden=false;
-watch.onclick=()=>{if(!movie.paused){movie.pause();return}movie.play().catch(()=>{watch.textContent='映像を再試行'})};
-movie.addEventListener('play',()=>{audio.pause();watch.textContent='Ⅱ　映像を一時停止'});
-movie.addEventListener('pause',()=>{watch.textContent=movie.ended?'▶　もう一度見る':'▶　続きから再生'});
-movie.addEventListener('ended',()=>{watch.textContent='▶　もう一度見る'});
-audio.addEventListener('play',()=>movie.pause());
-for(const d of document.querySelectorAll('dialog'))d.addEventListener('beforetoggle',e=>{if(e.newState==='open')movie.pause()});
+const movies=[...document.querySelectorAll('video')];
+function pauseVideos(except){for(const item of movies)if(item!==except)item.pause()}
+for(const movie of movies){
+ const watch=document.querySelector(`button[aria-controls="${movie.id}"]`);
+ watch.hidden=false;
+ watch.onclick=()=>{if(!movie.paused){movie.pause();return}movie.play().catch(e=>{if(e.name!=='AbortError')watch.textContent='映像を再試行'})};
+ movie.addEventListener('play',()=>{if(movie.paused)return;audio.pause();pauseVideos(movie);watch.textContent='Ⅱ　映像を一時停止'});
+ movie.addEventListener('pause',()=>{watch.textContent=movie.ended?'▶　もう一度見る':'▶　続きから再生'});
+ movie.addEventListener('ended',()=>{watch.textContent='▶　もう一度見る'});
+}
+audio.addEventListener('play',()=>{if(!audio.paused)pauseVideos()});
+for(const d of document.querySelectorAll('dialog'))d.addEventListener('beforetoggle',e=>{if(e.newState==='open')pauseVideos()});
 const frames=[...document.querySelectorAll('.frames img')];frames[0].src=$('.orbit img').src;let current=0;
 function frame(delta){current=(current+delta+frames.length)%frames.length;frames.forEach((f,i)=>f.hidden=i!==current);$('#frame-name').textContent=frames[current].alt+'　'+(current+1)+' / '+frames.length}
 for(const b of document.querySelectorAll('[data-step]'))b.onclick=()=>frame(Number(b.dataset.step));
